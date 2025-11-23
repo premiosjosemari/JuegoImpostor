@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impostor - Juego de palabras</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="card">
+    <!-- PANTALLA 1: Nº DE JUGADORES -->
+    <section id="screen-players">
+      <h1>¿Cuántos jugadores queréis ser?</h1>
+      <p class="subtitle">Elegid un número entre 1 y 30.</p>
+
+      <div class="section">
+        <span class="label">Número de jugadores</span>
+        <div class="value-display">
+          <strong><span id="players-count">1</span></strong> jugador(es)
+        </div>
+        <input
+          id="players-range"
+          type="range"
+          min="1"
+          max="30"
+          value="1"
+        />
+      </div>
+
+      <button class="btn" id="btn-aceptar-jugadores">Aceptar</button>
+      <button class="btn btn-secondary" id="btn-volver-players">Volver</button>
+    </section>
+
+    <!-- PANTALLA 2: Nº DE IMPOSTORES -->
+    <section id="screen-impostors" class="hidden">
+      <h1>¿Cuántos impostores queréis?</h1>
+      <p class="subtitle">Elegid un número entre 1 y 30.</p>
+
+      <div class="section">
+        <span class="label">Número de impostores</span>
+        <div class="value-display">
+          <strong><span id="impostors-count">1</span></strong> impostor(es)
+        </div>
+        <input
+          id="impostors-range"
+          type="range"
+          min="1"
+          max="30"
+          value="1"
+        />
+      </div>
+
+      <button class="btn" id="btn-aceptar-impostores">Aceptar</button>
+      <button class="btn btn-secondary" id="btn-volver-impostors">Volver</button>
+    </section>
+
+    <!-- PANTALLA 3: BOTONES DE JUGADORES -->
+    <section id="screen-game" class="hidden">
+      <h1>Turno de los jugadores</h1>
+      <p class="subtitle">
+        Cada jugador pulsa su botón, mira su rol en secreto y luego pulsa "Ocultar"
+        para pasar el móvil al siguiente.
+      </p>
+
+      <div class="section">
+        <span class="label">Jugadores</span>
+        <div id="players-container" class="players-container"></div>
+      </div>
+
+      <!-- AQUÍ ESTÁ EL BOTÓN QUE QUIERES -->
+      <button class="btn" id="btn-nueva-ronda">Ronda nueva</button>
+      <button class="btn btn-secondary" id="btn-volver-game">Volver</button>
+    </section>
+  </div>
+
+  <!-- VENTANA PARA MOSTRAR ROL + PALABRA O PISTA -->
+  <div id="role-modal" class="modal hidden">
+    <div class="modal-content">
+      <h2 id="modal-title">Jugador</h2>
+      <p><strong>Rol:</strong> <span id="modal-role"></span></p>
+      <p><strong id="modal-second-label">Palabra:</strong> <span id="modal-word"></span></p>
+      <button class="btn" id="modal-close">Ocultar</button>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,151 @@
+:root {
+  --bg: #020617;
+  --card: #0b1220;
+  --accent: #22c55e;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top, #1e293b 0, transparent 55%),
+    radial-gradient(circle at bottom, #020617 0, #000 65%);
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(15, 23, 42, 0.96);
+  border-radius: 24px;
+  padding: 24px 20px 20px;
+  box-shadow:
+    0 18px 45px rgba(0, 0, 0, 0.7),
+    0 0 0 1px rgba(148, 163, 184, 0.1);
+}
+
+h1 {
+  margin: 0 0 8px;
+  text-align: center;
+  font-size: 1.4rem;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.section {
+  margin-top: 12px;
+}
+
+.label {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 4px;
+  display: block;
+}
+
+.value-display {
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+input[type="range"] {
+  width: 100%;
+}
+
+/* Botones generales */
+.btn {
+  margin-top: 16px;
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  background: linear-gradient(to right, #22c55e, #4ade80);
+  color: #022c22;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+/* Botón secundario (Volver) */
+.btn-secondary {
+  background: transparent;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  color: var(--text);
+}
+
+/* Ocultar secciones y modal */
+.hidden {
+  display: none !important;
+}
+
+/* BOTONES DE JUGADORES */
+.players-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.player-btn {
+  flex: 1 1 45%;
+  min-width: 120px;
+  padding: 8px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  background: rgba(15, 23, 42, 0.9);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.player-btn:active {
+  transform: scale(0.97);
+}
+
+/* MODAL ROL + PALABRA / PISTA */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  width: 90%;
+  max-width: 360px;
+  background: #020617;
+  color: var(--text);
+  padding: 20px 18px 18px;
+  border-radius: 20px;
+  box-shadow:
+    0 18px 45px rgba(0, 0, 0, 0.9),
+    0 0 0 1px rgba(148, 163, 184, 0.5);
+  text-align: center;
+}
+
+.modal-content h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
